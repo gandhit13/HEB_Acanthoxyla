@@ -1,0 +1,7 @@
+*.rds
+*.bam
+*.fa
+*.fasta
+*.gz
+.ipynb_checkpoints/
+.DS_Store
