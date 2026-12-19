@@ -6,4 +6,4 @@
 .ipynb_checkpoints/
 .DS_Store
 PIPELINE_OVERVIEW.md
-./Discontinued_attempts/*
+Discontinued_attempts/
